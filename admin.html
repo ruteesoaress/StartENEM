@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Área do Administrador</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>Área do Administrador</h1>
+  <button onclick="logout()">Sair</button>
+</header>
+
+<section class="dashboard">
+  <h2>Painel de Controle</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>👥 Usuário Atual</h3>
+      <p id="adminEmail"></p>
+    </div>
+
+    <div class="card">
+      <h3>📊 Dados do Sistema</h3>
+      <p id="dados"></p>
+    </div>
+
+    <div class="card">
+      <h3>📝 Redação Enviada</h3>
+      <p id="redacaoAdmin"></p>
+    </div>
+
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
